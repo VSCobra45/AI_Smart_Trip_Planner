@@ -11,3 +11,6 @@ day-wise itineraries using Machine Learning and Deep Learning.
 
 ## Tech Stack
 Python, Scikit-learn, TensorFlow, OpenCV, MySQL, Streamlit
+
+##Live Deployment
+Streamlit : https://aismarttripplanner-xacucyvyg4fvsbiip8iku3.streamlit.app/
